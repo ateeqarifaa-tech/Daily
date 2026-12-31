@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-single/
+test-results/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+daily.zip
